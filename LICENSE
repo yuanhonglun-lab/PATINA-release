@@ -1,0 +1,47 @@
+PATINA 1.0.0
+Academic Research and Evaluation License, version 1.0
+
+1. Scope
+The rights holders of PATINA ("Licensors") make their original PATINA
+software, documentation and demonstration materials in this distribution
+available on the following terms. "Software" includes the Licensors' source
+code and standalone application. Third-party materials, dependencies and
+data remain subject to their own terms. No rights in third-party material
+are granted by this license.
+
+2. Free use
+The Licensors grant a worldwide, non-exclusive, royalty-free permission to
+download, install, run, inspect, copy and modify the Software and associated
+demonstration materials for non-commercial academic research, teaching,
+scientific replication and editorial or peer evaluation. These activities
+may include publishing scientific findings and analysis methods. No fee is
+charged for such use.
+
+3. Commercial use
+Commercial use requires a separate written paid license from the rights
+holders. Examples include integration into a commercial product, fee-based
+analysis for customers and research performed as a paid service for a
+commercial client. For licensing inquiries, contact the PATINA maintainers
+through the project repository. Prices and other commercial terms are
+agreed separately.
+
+4. Sharing and attribution
+You may share unmodified or modified copies for the purposes in section 2.
+Include this license, keep copyright and attribution notices, identify
+changes and do not suggest endorsement by the original authors. Recipients
+receive the same permissions from the Licensors under these terms. Platform
+rights to display or fork a public repository remain unaffected. For
+scientific reproducibility, please identify the software version when
+reporting results.
+
+5. Third-party rights
+This license does not restrict any right provided by applicable law or by
+a separate license for an independent component. Users may replace, debug,
+modify or reverse engineer linked libraries as permitted by their licenses.
+No right is granted to the unpublished data or separate scientific databases
+of the research group. Use the respective providers' terms for those data.
+
+6. Warranty
+The Software and demonstration materials are provided as is. To the extent
+permitted by applicable law, the Licensors make no warranties and disclaim
+liability for damages arising from their use. No trademark rights are granted.

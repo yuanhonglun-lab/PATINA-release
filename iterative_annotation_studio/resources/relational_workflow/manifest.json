@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "workflow_id": "bundled-relational-abundance-network",
+  "profile_id": "NTD32-WT2-final-abundance-v1",
+  "external_source_directory_required": false,
+  "user_rscript_path_required": false,
+  "components": [
+    "iterative_annotation_studio/services/relational_network.py",
+    "iterative_annotation_studio/relational_profile.py",
+    "iterative_annotation_studio/tools/relational_ntd32_allpairs_train_screen.R",
+    "iterative_annotation_studio/resources/relational_workflow/locked_profile.json"
+  ],
+  "r_packages": [
+    "data.table",
+    "jsonlite",
+    "ranger",
+    "Rcpp",
+    "RcppEigen",
+    "Matrix",
+    "lattice"
+  ]
+}

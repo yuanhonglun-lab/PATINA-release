@@ -1,0 +1,21 @@
+{
+  "schema_version": "1",
+  "created_at_utc": "2026-07-28T08:53:37+00:00",
+  "registry_source": "seed_species_registry_for_species_network.tsv",
+  "registry_sha256": "5d036ee6bdd018e64526bb7f4a040a0427a2b1042f36de5bdcb8e744f9a5f61b",
+  "occurrence_source": "taxonomy_occurrence_for_species_network.tsv",
+  "occurrence_sha256": "659d9a1c48f28880ec157097daf845dee86b5836095121e90ff13d5cd60dcaed",
+  "compound_master_source": "compound_master.parquet",
+  "compound_master_sha256": "6641f253397b196d742717d7d15b44848fd14c1ccc33cea548ee48e730f1afb1",
+  "taxonomy_backbone": "WFO_2025_12 with curated species-network additions",
+  "policy": "Soft reranking evidence only; never creates or removes candidates.",
+  "hard_filter": "false",
+  "creates_candidates": "false",
+  "registry_species": "18037",
+  "mapped_occurrence_rows": "1267955",
+  "plant_keys": "52600",
+  "species_key_pairs": "1101041",
+  "output_file": "plant_occurrence_prior.sqlite",
+  "output_bytes": 33398784,
+  "output_sha256": "5d0d9cf96104c2d9b940b146b8e685e1a42d10b218dc0cc246e9c934ede8fec6"
+}

@@ -1,0 +1,58 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# PATINA runtime and generated outputs
+.ias_runtime/
+dist/
+build/
+.portable_build_staging/
+results_gui_run/
+test_runs/
+validation/
+logs/
+z/
+debug.log
+*.log
+*.tmp
+*.bak
+
+# Portable archives are distributed as private GitHub Release assets
+*.zip
+*.zip.sha256
+
+# Local IDE and operating-system state
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local-only research and historical validation scripts
+tools/*
+!tools/audit_team_demo_package_sources.py
+!tools/audit_xput_numeric_feature_ids.py
+!tools/build_species_prior_index.py
+!tools/build_team_demo_package.ps1
+!tools/postprocess_xput_merged591_seed_trace.py
+!tools/xput_ui_full_control_smoke.py
+!tools/xput_ui_stability_smoke.py
+
+# Local-only interactive test helpers
+tests/real_data_smoke.py
+tests/preview_workbench.py
+tests/qualification_fixture.py
+tests/fixtures/relational_ntd32_allpairs/
+
+# The retained screenshot contains an unrelated full experimental dataset.
+team_demo_assets/screenshots/real-data-main-window.png
+
+# Local design notes
+design-qa.md

@@ -1,0 +1,32 @@
+{
+  "profile_id": "NTD32-WT2-final-abundance-v1",
+  "profile_label": "NTD32-WT2 final abundance network",
+  "knowledge_layers": [
+    "PRPN-R",
+    "PRPN-C"
+  ],
+  "candidate_universe": "all feature pairs without a correlation prefilter",
+  "training_positive_to_negative_ratio": "1:2",
+  "cv": {
+    "strategy": "5-fold stratified pair OOF",
+    "trees": 800,
+    "threshold_rule": "maximum balanced accuracy, then MCC, then F1",
+    "seed": 2025
+  },
+  "final_model": {
+    "engine": "ranger probability random forest",
+    "trees": 1200,
+    "post_threshold_rule": "endpoint Top-200 union by descending p_keep"
+  },
+  "frozen_ntd32_wt2_reference": {
+    "features": 4651,
+    "samples": 32,
+    "all_pairs": 10813575,
+    "training_positive": 181,
+    "training_negative": 362,
+    "observed_oof_threshold": 0.4207797619047619,
+    "threshold_passing_edges": 1919647,
+    "endpoint_top200_edges": 695549
+  },
+  "threshold_note": "The threshold selection rule is locked. The numerical threshold is re-estimated from the current training data and is not hard-coded."
+}
